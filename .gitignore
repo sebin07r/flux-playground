@@ -1,0 +1,11 @@
+# Windows / OneDrive noise
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Editor
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
